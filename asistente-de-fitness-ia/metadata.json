@@ -1,0 +1,6 @@
+{
+  "name": "Asistente de Fitness IA",
+  "description": "Una aplicación de fitness que utiliza IA para generar rutinas de entrenamiento personalizadas para hacer en casa, realizar un seguimiento de tu progreso y proporcionar orientación educativa para ayudarte a alcanzar tus objetivos de salud.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
